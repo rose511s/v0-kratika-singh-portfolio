@@ -4,11 +4,11 @@ import { Github, Linkedin, Mail, FileText, Code2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const socialLinks = [
-  { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Mail, href: "mailto:#", label: "Email" },
+  { icon: Github, href: "https://www.github.com/rose511s", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/kratikasinghaligarh", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:kratikasingh397@gmail.com", label: "Email" },
   { icon: Code2, href: "#", label: "LeetCode" },
-  { icon: FileText, href: "#", label: "Resume" },
+  { icon: FileText, href: "https://drive.google.com/file/d/1DPtQEecm835tF35-g4Eeg294YRHs3rIZ/view?usp=drivesdk", label: "Resume" },
 ]
 
 export function Hero() {
