@@ -60,15 +60,18 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="flex-shrink-0">
-            <div className="relative w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl shadow-primary/10">
-              <Image
-                src="/images/profile.jpg"
-                alt="Kratika Singh"
-                fill
-                className="object-cover object-top"
-                priority
-              />
+          <div className="flex-shrink-0 flex justify-center md:justify-end">
+            <div className="relative group">
+              <div className="absolute -inset-1 bg-gradient-to-br from-primary/40 via-primary/20 to-transparent rounded-full blur-md opacity-75 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 rounded-full overflow-hidden border-2 border-primary/30 ring-1 ring-primary/10 ring-offset-4 ring-offset-background">
+                <Image
+                  src="/images/profile.jpg"
+                  alt="Kratika Singh"
+                  fill
+                  className="object-cover object-top scale-105 group-hover:scale-110 transition-transform duration-500"
+                  priority
+                />
+              </div>
             </div>
           </div>
         </div>
