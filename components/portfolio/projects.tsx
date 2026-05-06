@@ -11,7 +11,7 @@ const projects = [
     icon: Link2,
     tech: ["Python", "Django", "React", "PostgreSQL"],
     highlight: "30% engagement boost",
-    link: "#",
+    link: "https://www.github.com/rose511s",
   },
   {
     title: "Multiple Disease Prediction",
@@ -19,7 +19,7 @@ const projects = [
     icon: Brain,
     tech: ["Python", "Scikit-Learn", "Pandas", "NumPy"],
     highlight: "78% accuracy",
-    link: "#",
+    link: "https://www.github.com/rose511s",
   },
   {
     title: "IoT Home Automation",
@@ -27,7 +27,7 @@ const projects = [
     icon: Home,
     tech: ["Arduino", "Blynk", "IoT", "C++"],
     highlight: "30% energy reduction",
-    link: "#",
+    link: "https://www.github.com/rose511s",
   },
 ]
 
