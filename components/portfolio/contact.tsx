@@ -7,7 +7,7 @@ const socialLinks = [
   { icon: Github, href: "https://www.github.com/rose511s", label: "GitHub" },
   { icon: Linkedin, href: "https://www.linkedin.com/in/kratikasinghaligarh", label: "LinkedIn" },
   { icon: Mail, href: "mailto:kratikasingh397@gmail.com", label: "Email" },
-  { icon: FileText, href: "https://drive.google.com/file/d/19n1oxacr4gQayNwBEeTjYTlJVGa4Eqbt/view?usp=sharing", label: "Resume" },
+  { icon: FileText, href: "https://drive.google.com/file/d/19n1oxacr4gQayNwBEeTjYTlJVGa4Eqbt/view?usp=drive_link", label: "Resume" },
 ]
 
 export function Contact() {
