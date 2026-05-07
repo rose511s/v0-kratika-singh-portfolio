@@ -27,7 +27,7 @@ const projects = [
     icon: Home,
     tech: ["Arduino", "Blynk", "IoT", "C++"],
     highlight: "30% energy reduction",
-    link: "#",
+    link: "https://github.com/rose511s/IoT-Based-Home-Automation-Solution",
   },
 ]
 
