@@ -6,12 +6,12 @@ import { ArrowUpRight, Link2, Brain, Home } from "lucide-react"
 
 const projects = [
   {
-    title: "Prompt ",
-    description: "A full-stack URL shortening service with analytics tracking that increased user engagement by 30%. Features include custom short URLs, click tracking, and comprehensive analytics dashboard.",
+    title: "Prompt Companion",
+    description: "It is an open-source library of structured prompts for software development and DevOps workflows,helps engineers accelerate tasks like CI/CD setup, debugging, code reviews, documentation, testing, and security audits using frameworks such as CO-STAR and Chain-of-Thought. Built for collaboration and continuous improvement by the developer community. ",
     icon: Link2,
-    tech: ["Python", "Django", "React", "PostgreSQL"],
-    highlight: "30% engagement boost",
-    link: "https://github.com/rose511s/URL-Shortener-",
+    tech: ["Python", "Django", "REST", "Terraform", "PRompt Engineering"],
+    highlight: "Boosted developer productivity by 40%",
+    link: "https://prompt-companion-app.lovable.app",
   },
   {
     title: "URL Shortener",
