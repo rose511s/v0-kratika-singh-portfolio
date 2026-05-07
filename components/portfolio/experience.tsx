@@ -36,6 +36,18 @@ const achievements = [
     title: "#1 Rank in IT",
     description: "Top performer in Information Technology department",
   },
+  {
+    "title": "Literary Club President",
+    "description": "Led the club with strategic direction and team engagement"
+  },
+  {
+    "title": "Infosys Springboard - Pragati",
+    "description": "Enhanced skills in AI, cloud (AWS, Azure), and data analytics (Python, TensorFlow)"
+  },
+  {
+    "title": "Google Cloud Skills Boost",
+    "description": "Achieved Ultimate Milestone+ demonstrating advanced cloud proficiency"
+  },
 ]
 
 export function Experience() {
