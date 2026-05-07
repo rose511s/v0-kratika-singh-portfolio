@@ -46,7 +46,7 @@ export function Contact() {
         <div className="font-mono text-sm text-muted-foreground pt-8 border-t border-border">
           <p>Designed & Built by Kratika Singh</p>
           <p className="mt-2">
-            <span className="text-primary">{">"}</span> rose511s.github.io
+            <span className="text-primary">{">"}</span> rose511s
           </p>
         </div>
       </div>
