@@ -11,7 +11,7 @@ const projects = [
     icon: Link2,
     tech: ["Python", "Django", "React", "PostgreSQL"],
     highlight: "30% engagement boost",
-    link: "#",
+    link: "https://github.com/rose511s/URL-Shortener-",
   },
   {
     title: "Multiple Disease Prediction",
@@ -19,7 +19,7 @@ const projects = [
     icon: Brain,
     tech: ["Python", "Scikit-Learn", "Pandas", "NumPy"],
     highlight: "78% accuracy",
-    link: "#",
+    link: "",
   },
   {
     title: "IoT Home Automation",
