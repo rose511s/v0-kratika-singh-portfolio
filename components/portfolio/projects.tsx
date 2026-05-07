@@ -19,7 +19,7 @@ const projects = [
     icon: Brain,
     tech: ["Python", "Scikit-Learn", "Pandas", "NumPy"],
     highlight: "78% accuracy",
-    link: "",
+    link: "https://github.com/rose511s/Multiple-disease-prediction-system",
   },
   {
     title: "IoT Home Automation",
