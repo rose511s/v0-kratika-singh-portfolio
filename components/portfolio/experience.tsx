@@ -107,6 +107,7 @@ export function Experience() {
               <span className="w-2 h-2 rounded-full bg-primary"></span>
               Achievements
             </h3>
+            <div className="space-y-4">
             {achievements.map((achievement) => (
               <Card key={achievement.title} className="bg-card border-border">
                 <CardContent className="pt-6">
