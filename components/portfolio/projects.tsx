@@ -6,6 +6,14 @@ import { ArrowUpRight, Link2, Brain, Home } from "lucide-react"
 
 const projects = [
   {
+    title: "Prompt ",
+    description: "A full-stack URL shortening service with analytics tracking that increased user engagement by 30%. Features include custom short URLs, click tracking, and comprehensive analytics dashboard.",
+    icon: Link2,
+    tech: ["Python", "Django", "React", "PostgreSQL"],
+    highlight: "30% engagement boost",
+    link: "https://github.com/rose511s/URL-Shortener-",
+  },
+  {
     title: "URL Shortener",
     description: "A full-stack URL shortening service with analytics tracking that increased user engagement by 30%. Features include custom short URLs, click tracking, and comprehensive analytics dashboard.",
     icon: Link2,
